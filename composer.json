@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-lead-recycling",
+    "description": "VICIdial Lead Recycling Strategies That Actually Work",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "lead",
+        "recycling"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-lead-recycling/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialLeadRecycling\\": "src/"
+        }
+    }
+}
